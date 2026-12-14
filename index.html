@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>eCitizen Kenya – improved prototype</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/styles.css"></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+ <a class="brand" href="#top" aria-label="eCitizen home"><img src="assets/logo.png" alt=""><span>eCitizen</span></a>
+ <a class="pill w" href="#start" data-i="signin">Sign in</a>
+ <div class="tools">
+  <button class="ib" id="lang" aria-label="Change language to Kiswahili">SW</button>
+  <button class="ib blue" id="a11y" aria-label="Accessibility options: larger text and high contrast" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="5" r="2"/><path d="M5 9l7 1.5L19 9M12 10.5V15l-3 6M12 15l3 6"/></svg></button>
+  <button class="ib" id="mb" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+ </div>
+ <nav id="menu" aria-label="Main">
+  <a href="#services">Services</a><a href="#agencies">Agencies</a><a href="#counties">Counties</a><a href="#why">Why register</a><a href="#help">Help &amp; contact</a>
+  <hr><a href="#" id="fs">Text size: <b id="fsv">Normal</b> (tap to change)</a><a href="#" id="hc">High contrast: <b id="hcv">Off</b></a><a href="#" id="th">Dark mode: <b id="thv">Auto</b></a>
+ </nav>
+</header>
+<div id="top"></div>
+<div class="hero">
+ <h1 data-i="h1">Government of Kenya services simplified</h1>
+ <p class="sub" data-i="sub">All your government records unified</p>
+ <div class="panel">
+  <form class="search" role="search" onsubmit="return false"><label for="q" class="sr" style="position:absolute;left:-999px">Search services</label>
+   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+   <input id="q" type="search" autocomplete="off" placeholder="Search a service, e.g. passport" data-p="ph" aria-controls="sugg">
+   <ul id="sugg" aria-live="polite"></ul></form>
+  <div class="q" id="quick" aria-label="Popular services"></div>
+ </div>
+</div>
+<div class="start" id="start"><div class="in">
+ <div><h2 data-i="gs">Get started on eCitizen today</h2><p data-i="gsp">One account for every service. Register with your ID number.</p></div>
+ <div class="btns"><a class="pill w" href="#" data-act="Sign in" data-i="signin">Sign in</a><a class="pill g" href="#" data-act="Register" data-i="reg">Register</a></div>
+</div></div>
+<div class="teal"><b>22,000+</b> <span data-i="stat">government services from</span> <b>100+</b> <span data-i="stat2">ministries, counties, departments and agencies</span></div>
+<main id="main">
+<section id="services"><div class="sh"><h2 class="t" data-i="ag">Agencies</h2><button class="link" id="reset" hidden>Clear filters</button></div>
+ <input class="flt" id="af" type="search" placeholder="Filter agencies by name" aria-label="Filter agencies by name">
+ <div class="chips" id="chips" role="group" aria-label="Filter agencies by topic"></div>
+ <div class="grid" id="agencies"></div><p class="empty" id="none" hidden>No agencies match. Try another word or clear filters.</p>
+ <button class="more" id="more"></button></section>
+<section id="counties"><div class="sh"><h2 class="t" data-i="co">Counties</h2></div>
+ <p style="color:var(--mu);margin:4px 0 0">Counties currently on eCitizen.</p><div class="grid" id="cgrid"></div>
+ <button class="more" id="cmore">View all counties</button></section>
+<section id="why"><h2 class="t">The single point of access for all government services</h2>
+ <p style="color:var(--mu);margin:6px 0 0">Get information about government online services and make applications quickly and easily.</p>
+ <div class="feat">
+  <div><svg viewBox="0 0 48 48" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round"><path d="M14 22v-6a10 10 0 0120 0v6"/><rect x="8" y="22" width="32" height="20" rx="3"/><circle cx="24" cy="32" r="4" fill="#14b04b" stroke="#111"/></svg><span><h3>One log-in, all government services</h3><p>All you need is one account. Citizens and residents can register with an ID number.</p></span></div>
+  <div><svg viewBox="0 0 48 48" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round"><rect x="6" y="6" width="36" height="26" rx="3"/><path d="M18 42h12M24 32v10"/><rect x="20" y="10" width="8" height="12" fill="#14b04b" stroke="none"/></svg><span><h3>A single unified citizen’s profile</h3><p>Your information as a citizen or resident from across government is accessible through your profile.</p></span></div>
+ </div></section></main>
+<footer id="help"><div class="in"><a href="#">Help centre</a><a href="#">Contact support</a><a href="#">How to register</a><a href="#">Privacy</a><a href="#">Accessibility</a><a href="#top">Back to top ↑</a></div></footer>
+<div id="toast" role="status"></div>
+<script src="js/app.js"></script></body></html>
